@@ -1,0 +1,1 @@
+An AI‑powered application that analyzes text and identifies the emotional tone behind it. The tool classifies input as Positive, Negative, or Neutral, helping users understand opinions, feedback, and customer sentiment quickly and accurately.
